@@ -1,0 +1,8 @@
+{
+  "name": "Remix Keystone Estates",
+  "description": "Online Real Estate Management System for administrators, property managers, and tenants to manage property listings, rental applications, lease agreements, and communications.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
